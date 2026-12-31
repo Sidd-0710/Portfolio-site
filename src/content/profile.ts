@@ -21,7 +21,7 @@ export const PROFILE = {
 
 export const CONTACT = {
   email: 'siddheshwarchirkute2003@gmail.com',
-  linkedin: 'https://linkedin.com/in/siddheshwarchirkute',
+  linkedin: 'https://www.linkedin.com/in/siddheshwar-chirkute-8b745a193/',
   github: 'https://github.com/Sidd-0710',
 } as const
 

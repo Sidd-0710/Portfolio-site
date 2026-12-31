@@ -5,7 +5,7 @@ import { ArrowRightIcon, DownloadIcon, GitHubIcon, LinkedInIcon } from '@/compon
 
 const SOCIAL_LINKS = [
   { href: 'https://github.com/Sidd-0710',               label: 'GitHub profile (opens in a new tab)',   Icon: GitHubIcon   },
-  { href: 'https://linkedin.com/in/siddheshwarchirkute', label: 'LinkedIn profile (opens in a new tab)', Icon: LinkedInIcon },
+  { href: 'https://www.linkedin.com/in/siddheshwar-chirkute-8b745a193/', label: 'LinkedIn profile (opens in a new tab)', Icon: LinkedInIcon },
 ] as const
 
 const TAGS = ['Code', 'Data', 'Models', 'Products'] as const
