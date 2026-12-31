@@ -24,7 +24,7 @@ const LABELLED: readonly [question: string, answers: readonly string[]][] = [
   ['Has he deployed anything?',                ['autovalue-production', 'project-autovalue']],
   ['How can I contact him?',                   ['availability']],
   ['Tell me about his education',              ['education']],
-  ['What did he do at TTn Garage?',            ['job-0']],
+  ['What did he do at Krebzinstar Pvt. Ltd.?',            ['job-0']],
   ['What is Signal?',                          ['project-signal']],
   ['Which database does he use?',              ['skills-backend']],
   ['What would he improve in Seatly next?',    ['seatly-next']],

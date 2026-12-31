@@ -37,7 +37,7 @@ export interface Job {
 export const JOBS: readonly Job[] = [
   {
     role:    'Full-Stack Developer Intern',
-    company: 'TTn Garage',
+    company: 'Krebzinstar Pvt. Ltd.',
     period:  'Jun 2026 – Present',
     bullets: [
       'Building full-stack features in React.js, Node.js, and Express.js: REST API integrations and responsive UI components.',
@@ -71,7 +71,7 @@ export const LEARNING_NOTE = 'Currently going deep on RAG, cloud deployment, and
 
 export const ABOUT_PARAGRAPHS: readonly string[] = [
   'I’ve loved coding since school, enough that I took Computer Science as an extra subject in 12th grade. Coding is my dopamine: it’s how I unwind, and it’s where my best ideas come from.',
-  'I’m a Computer Engineering student and a full-stack intern at TTn Garage, going deep on AI engineering. I recently deployed my first ML product to production: a used-car price predictor trained on 40,000+ real listings. RAG is next on the list.',
+  'I’m a Computer Engineering student and a full-stack intern at Krebzinstar Pvt. Ltd., going deep on AI engineering. I recently deployed my first ML product to production: a used-car price predictor trained on 40,000+ real listings. RAG is next on the list.',
   'Away from the screen, you’ll find me cycling, swimming, or halfway through an anime or a romance series.',
 ]
 
